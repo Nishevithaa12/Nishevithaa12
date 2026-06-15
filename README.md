@@ -16,9 +16,9 @@ I'm a Biomedical Engineer passionate about Artificial Intelligence, Healthcare T
 
 🏆 **Highlights**
 
--IEEE Published Author (ICECST 2025)
--AI Intern at MUSE Diagnostics
--2nd Place – Department Project Open Day
+- IEEE Published Author (ICECST 2025)
+- AI Intern at MUSE Diagnostics
+- 2nd Place – Department Project Open Day
 
 📂 **Projects**
 - [AI-Powered Respiratory Anomaly Risk Detection](https://github.com/Nishevithaa12/Ai-Powered-Respiratory-Anomaly-Risk-Detection.git) – Detects respiratory anomalies from audio samples using deep learning.
